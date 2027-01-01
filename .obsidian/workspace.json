@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sessions/2027-01-01.md",
+                "file": "Map.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2027-01-01"
+              "title": "Map"
             }
           },
           {
@@ -245,8 +245,8 @@
   },
   "active": "efac10929737a87f",
   "lastOpenFiles": [
-    "Players/Sir Igneous the grand knight.md",
     "Sessions/2027-01-01.md",
+    "Players/Sir Igneous the grand knight.md",
     "Players/Stowićh.md",
     "Pasted image 20270101164406.png",
     "Pasted image 20270101163332.png",
