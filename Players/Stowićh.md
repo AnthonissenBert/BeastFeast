@@ -1,4 +1,5 @@
 PC of Bert
+he/him
 
 iconography
 ![[Pasted image 20261008212525.png]]
