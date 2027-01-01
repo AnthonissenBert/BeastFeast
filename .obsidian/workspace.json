@@ -11,10 +11,17 @@
             "id": "ddfa33a1699b431c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Sessions/2026-11-20.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "2026-11-20"
             }
           }
         ]
@@ -185,7 +192,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "26d17578a9b2942e",
+  "active": "ddfa33a1699b431c",
   "lastOpenFiles": [
     "Sessions/2026-11-20.md",
     "Monsters/Ghost scorpion.md",
