@@ -4,49 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "ae1d6d2cd390411e",
+        "id": "352de3a6543a93a2",
         "type": "tabs",
         "children": [
           {
-            "id": "9ccdc18c6a415041",
+            "id": "ddfa33a1699b431c",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "7aba6aee309297f5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessions/2026-11-20.md",
-                "mode": "source",
-                "source": false
-              },
               "icon": "lucide-file",
-              "title": "2026-11-20"
-            }
-          },
-          {
-            "id": "431f29bbcacc43ca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Monsters/Ghost scorpion.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ghost scorpion"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -214,14 +185,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7aba6aee309297f5",
+  "active": "26d17578a9b2942e",
   "lastOpenFiles": [
+    "Sessions/2026-11-20.md",
+    "Monsters/Ghost scorpion.md",
     "Plot.md",
     "Sessions/2026-10-08.md",
     "Untitled.base",
     "Recepies/foraged item list.md",
-    "Sessions/2026-11-20.md",
-    "Monsters/Ghost scorpion.md",
     "Recepies/premade/Grandma's apricot pie.md",
     "Sessions/2026-09-05.md",
     "Players/Stowićh.md",
