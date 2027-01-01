@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sessions/2026-10-08.md",
+                "file": "Sessions/2027-01-01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-10-08"
+              "title": "2027-01-01"
             }
           },
           {
@@ -230,8 +230,8 @@
   "active": "ddfa33a1699b431c",
   "lastOpenFiles": [
     "Sessions/2026-11-20.md",
-    "Sessions/2027-01-01.md",
     "Sessions/2026-10-08.md",
+    "Sessions/2027-01-01.md",
     "Sessions/2026-09-05.md",
     "Monsters/Ghost scorpion.md",
     "Plot.md",
