@@ -42,7 +42,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Map.md",
+                "file": "Sessions/2027-01-01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -50,7 +50,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Map"
+              "title": "2027-01-01"
             }
           }
         ],
@@ -224,12 +224,12 @@
   },
   "active": "4822b58ac9672f8c",
   "lastOpenFiles": [
+    "Map.md",
     "_assets/Pasted image 20270101173507.markers.json",
     "Pasted image 20270101173507.markers.json",
     "_assets/Pasted image 20270101173507.png",
     "_assets/Pasted image 20270101163332.png",
     "_assets/Templates/Session.template.md",
-    "Map.md",
     "Sessions/2027-01-01.md",
     "_assets/ZoomMap/library.json",
     "_assets/ZoomMap",
@@ -265,7 +265,6 @@
     "_assets/images/Pasted image 20261008214931.png",
     "Locations/Shallows.md",
     "Recepies/suspicious stew.md",
-    "_assets/character_2026-09-05 1.json",
-    "_assets/character_2026-09-05.json"
+    "_assets/character_2026-09-05 1.json"
   ]
 }
