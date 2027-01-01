@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sessions/2026-11-20.md",
+                "file": "Sessions/2027-01-01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-11-20"
+              "title": "2027-01-01"
             }
           }
         ]
@@ -195,6 +195,7 @@
   "active": "ddfa33a1699b431c",
   "lastOpenFiles": [
     "Sessions/2026-11-20.md",
+    "Sessions/2027-01-01.md",
     "Monsters/Ghost scorpion.md",
     "Plot.md",
     "Sessions/2026-10-08.md",
@@ -229,7 +230,6 @@
     "Locations/Toastranch.md",
     "Locations/Rosemary's pass.md",
     "NPC's/Larry.md",
-    "Monsters/Lavenders Court.md",
     "Recepies",
     "_assets/Templates",
     "_assets"
