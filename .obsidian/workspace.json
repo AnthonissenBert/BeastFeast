@@ -58,8 +58,7 @@
               "title": "Carat"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -227,8 +226,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "86d91b2a1e85ec4b",
+  "active": "efac10929737a87f",
   "lastOpenFiles": [
+    "Players/Stowićh.md",
+    "Pasted image 20270101164406.png",
     "Pasted image 20270101163332.png",
     "Sessions/2027-01-01.md",
     "NPC's/Carat.md",
@@ -241,7 +242,6 @@
     "Monsters/Ghost scorpion.md",
     "Recepies/foraged item list.md",
     "Recepies/premade/Grandma's apricot pie.md",
-    "Players/Stowićh.md",
     "Monsters/ghost scorpions.md",
     "NPC's/Bertha.md",
     "Locations/berries.md",
