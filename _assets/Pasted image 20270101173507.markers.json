@@ -1,0 +1,39 @@
+{
+  "size": {
+    "w": 387,
+    "h": 516
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    {
+      "path": "_assets/Pasted image 20270101173507.png"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "_assets/Pasted image 20270101173507.png",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "markerRevealLayerIds": [],
+    "showGrids": true
+  },
+  "textLayers": []
+}
