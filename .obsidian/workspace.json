@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "39b8e01a21f4f630",
+            "id": "efac10929737a87f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Map.md",
+                "file": "Sessions/2027-01-01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Map"
+              "title": "2027-01-01"
             }
           }
         ]
@@ -192,10 +192,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "39b8e01a21f4f630",
+  "active": "efac10929737a87f",
   "lastOpenFiles": [
-    "Sessions/2027-01-01.md",
     "Map.md",
+    "Sessions/2027-01-01.md",
     "Plot.md",
     "Untitled.base",
     "Sessions/2026-11-20.md",
