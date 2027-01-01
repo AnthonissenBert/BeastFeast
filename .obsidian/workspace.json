@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sessions/2027-01-01.md",
+                "file": "NPC's/Carat.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2027-01-01"
+              "title": "Carat"
             }
           }
         ]
@@ -194,8 +194,8 @@
   },
   "active": "efac10929737a87f",
   "lastOpenFiles": [
-    "Map.md",
     "Sessions/2027-01-01.md",
+    "Map.md",
     "Plot.md",
     "Untitled.base",
     "Sessions/2026-11-20.md",
