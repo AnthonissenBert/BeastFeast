@@ -59,7 +59,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "fowlbear.md",
+                "file": "Sessions/2027-01-01.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -67,7 +67,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "fowlbear"
+              "title": "2027-01-01"
             }
           },
           {
@@ -292,12 +292,13 @@
   },
   "active": "5e904645428ad752",
   "lastOpenFiles": [
+    "_assets/Pasted image 20270101184158.png",
+    "Map.md",
     "fowlbear.md",
     "Sessions/2027-01-01.md",
     "Players/Quinn Athalar.md",
     "Players/Stowićh.md",
     "Players/Sir Igneous the grand knight.md",
-    "Map.md",
     "_assets/Pasted image 20270101173507.markers.json",
     "Pasted image 20270101173507.markers.json",
     "_assets/Pasted image 20270101173507.png",
@@ -333,7 +334,6 @@
     "_assets/images",
     "_assets/images/Pasted image 20261008214920.png",
     "_assets/images/Pasted image 20261008214931.png",
-    "Locations/Shallows.md",
     "_assets/character_2026-09-05 1.json"
   ]
 }
