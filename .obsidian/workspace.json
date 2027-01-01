@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "2027-01-01"
             }
+          },
+          {
+            "id": "ab09d62270feb5aa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "NPC's/Carat.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Carat"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,10 +210,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "efac10929737a87f",
+  "active": "ab09d62270feb5aa",
   "lastOpenFiles": [
-    "NPC's/Carat.md",
     "Sessions/2027-01-01.md",
+    "NPC's/Carat.md",
     "Map.md",
     "Plot.md",
     "Untitled.base",
