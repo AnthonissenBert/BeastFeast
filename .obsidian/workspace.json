@@ -23,6 +23,23 @@
               "icon": "lucide-file",
               "title": "2027-01-01"
             }
+          },
+          {
+            "id": "bc7d9e670e2d8f47",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sessions/2026-11-20.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-20"
+            }
           }
         ]
       }
