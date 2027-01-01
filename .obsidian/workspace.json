@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "2027-01-01"
             }
+          },
+          {
+            "id": "58b60cb8f9489a98",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Plot.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Plot"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -192,15 +210,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "39b8e01a21f4f630",
+  "active": "58b60cb8f9489a98",
   "lastOpenFiles": [
-    "Sessions/2026-09-05.md",
-    "Sessions/2027-01-01.md",
+    "Untitled.base",
     "Sessions/2026-11-20.md",
+    "Sessions/2027-01-01.md",
+    "Sessions/2026-09-05.md",
     "Sessions/2026-10-08.md",
     "Monsters/Ghost scorpion.md",
     "Plot.md",
-    "Untitled.base",
     "Recepies/foraged item list.md",
     "Recepies/premade/Grandma's apricot pie.md",
     "Players/Stowićh.md",
@@ -229,7 +247,6 @@
     "Recepies/meat stew.md",
     "Locations/Toastranch.md",
     "Locations/Rosemary's pass.md",
-    "NPC's/Larry.md",
     "Recepies",
     "_assets/Templates",
     "_assets"
