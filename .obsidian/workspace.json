@@ -41,8 +41,7 @@
               "title": "2026-11-20"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -210,10 +209,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bc7d9e670e2d8f47",
+  "active": "ddfa33a1699b431c",
   "lastOpenFiles": [
-    "Sessions/2027-01-01.md",
     "Sessions/2026-11-20.md",
+    "Sessions/2027-01-01.md",
     "Monsters/Ghost scorpion.md",
     "Plot.md",
     "Sessions/2026-10-08.md",
