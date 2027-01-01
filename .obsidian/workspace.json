@@ -57,9 +57,26 @@
               "icon": "lucide-file",
               "title": "2026-11-20"
             }
+          },
+          {
+            "id": "39b8e01a21f4f630",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sessions/2027-01-01.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2027-01-01"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -227,11 +244,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ddfa33a1699b431c",
+  "active": "39b8e01a21f4f630",
   "lastOpenFiles": [
     "Sessions/2026-11-20.md",
-    "Sessions/2026-10-08.md",
     "Sessions/2027-01-01.md",
+    "Sessions/2026-10-08.md",
     "Sessions/2026-09-05.md",
     "Monsters/Ghost scorpion.md",
     "Plot.md",
