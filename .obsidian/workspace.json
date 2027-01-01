@@ -41,8 +41,7 @@
               "title": "Carat"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -210,10 +209,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ab09d62270feb5aa",
+  "active": "efac10929737a87f",
   "lastOpenFiles": [
-    "Sessions/2027-01-01.md",
     "NPC's/Carat.md",
+    "Sessions/2027-01-01.md",
     "Map.md",
     "Plot.md",
     "Untitled.base",
