@@ -8,52 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "efac10929737a87f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Map.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Map"
-            }
-          },
-          {
-            "id": "fc00a4740a391464",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "_assets/Pasted image 20270101163332.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20270101163332"
-            }
-          },
-          {
-            "id": "4822b58ac9672f8c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Sessions/2027-01-01.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "2027-01-01"
-            }
-          },
-          {
             "id": "5e904645428ad752",
             "type": "leaf",
             "state": {
@@ -69,60 +23,8 @@
               "icon": "lucide-file",
               "title": "2027-01-01"
             }
-          },
-          {
-            "id": "7da5cb2a345ca112",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Players/Sir Igneous the grand knight.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Sir Igneous the grand knight"
-            }
-          },
-          {
-            "id": "c1795e9621e8ee59",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Players/Stowićh.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Stowićh"
-            }
-          },
-          {
-            "id": "b4182ce48a193549",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Players/Quinn Athalar.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Quinn Athalar"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -292,17 +194,17 @@
   },
   "active": "5e904645428ad752",
   "lastOpenFiles": [
-    "_assets/Pasted image 20270101184158.png",
-    "Map.md",
     "fowlbear.md",
     "Sessions/2027-01-01.md",
+    "_assets/Pasted image 20270101163332.png",
+    "_assets/Pasted image 20270101184158.png",
+    "Map.md",
     "Players/Quinn Athalar.md",
     "Players/Stowićh.md",
     "Players/Sir Igneous the grand knight.md",
     "_assets/Pasted image 20270101173507.markers.json",
     "Pasted image 20270101173507.markers.json",
     "_assets/Pasted image 20270101173507.png",
-    "_assets/Pasted image 20270101163332.png",
     "_assets/Templates/Session.template.md",
     "_assets/ZoomMap/library.json",
     "_assets/ZoomMap",
