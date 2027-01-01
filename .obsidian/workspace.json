@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Players/Sir Igneus the grand knight.md",
+                "file": "Players/Sir Igneous the grand knight.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Sir Igneus the grand knight"
+              "title": "Sir Igneous the grand knight"
             }
           },
           {
@@ -75,8 +75,7 @@
               "title": "Carat"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -244,8 +243,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "93275f1758ae2b70",
+  "active": "efac10929737a87f",
   "lastOpenFiles": [
+    "Players/Sir Igneous the grand knight.md",
     "Sessions/2027-01-01.md",
     "Players/Stowićh.md",
     "Pasted image 20270101164406.png",

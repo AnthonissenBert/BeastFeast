@@ -5,7 +5,7 @@ Session Number: "0"
 ---
 # Players
 - [ ] [[Flora]]
-- [ ] [[Sir Igneus the grand knight]]
+- [ ] [[Sir Igneous the grand knight]]
 - [ ] [[D'up D'up]]
 - [ ] [[Stowićh]]
 - [ ] [[Mosswick]]
