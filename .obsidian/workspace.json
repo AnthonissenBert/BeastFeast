@@ -8,6 +8,23 @@
         "type": "tabs",
         "children": [
           {
+            "id": "7ccfa446b801e86c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sessions/2027-01-01.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2027-01-01"
+            }
+          },
+          {
             "id": "ddfa33a1699b431c",
             "type": "leaf",
             "state": {
@@ -41,7 +58,8 @@
               "title": "2026-11-20"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,12 +229,12 @@
   },
   "active": "ddfa33a1699b431c",
   "lastOpenFiles": [
-    "Sessions/2026-09-05.md",
-    "Sessions/2027-01-01.md",
     "Sessions/2026-11-20.md",
+    "Sessions/2027-01-01.md",
+    "Sessions/2026-10-08.md",
+    "Sessions/2026-09-05.md",
     "Monsters/Ghost scorpion.md",
     "Plot.md",
-    "Sessions/2026-10-08.md",
     "Untitled.base",
     "Recepies/foraged item list.md",
     "Recepies/premade/Grandma's apricot pie.md",
